@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Set Up Windows Apps
+Comment=Check Wine support
+Exec=konsole -e /usr/local/bin/skyos-windows-setup
+Icon=applications-other
+Terminal=false
+Categories=System;

@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+if command -v wine >/dev/null 2>&1; then
+  echo 'Wine is installed. Run Windows programs with: wine your-program.exe'
+else
+  echo 'Wine is not available in this SkyOS repository yet.'
+  echo 'Enable a compatible Debian repository, then install wine and winetricks.'
+fi

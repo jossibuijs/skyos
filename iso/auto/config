@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+# Debian live-build configuration. It creates an image only and never writes a disk.
+lb config noauto --distribution stable --architectures amd64 --binary-images iso-hybrid --bootappend-live "boot=live components quiet splash hostname=skyos" --debian-installer live --archive-areas "main contrib non-free-firmware" --apt-recommends true --iso-application "SkyOS Horizon" --iso-publisher "SkyOS Project" --iso-volume "SKYOS_HORIZON" --memtest none

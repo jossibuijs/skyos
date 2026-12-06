@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Set Up Android Apps
+Comment=Check Waydroid support
+Exec=konsole -e /usr/local/bin/skyos-android-setup
+Icon=phone
+Terminal=false
+Categories=System;

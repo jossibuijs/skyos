@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+if command -v waydroid >/dev/null 2>&1; then
+  echo 'Waydroid is already installed.'
+  echo 'Run: sudo waydroid init'
+  exit 0
+fi
+
+echo 'SkyOS Android support is not installed yet.'
+echo 'This preview needs a compatible Waydroid repository and kernel support.'
+echo 'When available, install Waydroid, then run: sudo waydroid init'
+exit 0

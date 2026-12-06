@@ -1,0 +1,27 @@
+[identity]
+name = "SkyOS"
+codename = "Horizon"
+version = "0.1.0"
+architecture = "x86_64"
+
+[base]
+distribution = "debian"
+suite = "stable"
+kernel = "linux"
+boot_mode = "uefi"
+
+[experience]
+desktop = "KDE Plasma"
+display_manager = "sddm"
+installer = "calamares"
+package_format = "apt + flatpak"
+
+[compatibility]
+android_runtime = "waydroid"
+windows_runtime = "wine"
+windows_game_runtime = "proton"
+virtual_machine = "virt-manager"
+
+[release]
+image_label = "SkyOS Horizon"
+channel = "preview"

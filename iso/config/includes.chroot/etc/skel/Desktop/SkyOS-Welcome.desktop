@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Welcome to SkyOS
+Comment=Learn about SkyOS Horizon
+Exec=xdg-open /usr/share/doc/skyos/welcome.html
+Icon=help-about
+Terminal=false
+Categories=System;

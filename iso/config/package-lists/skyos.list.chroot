@@ -1,0 +1,22 @@
+# SkyOS Horizon desktop and live-image foundation.
+linux-image-amd64
+systemd-sysv
+network-manager
+plasma-desktop
+sddm
+dolphin
+konsole
+firefox-esr
+flatpak
+plasma-discover
+plasma-discover-backend-flatpak
+# The graphical disk installer is added after the release base is pinned.
+grub-efi-amd64
+shim-signed
+sudo
+git
+curl
+unzip
+qemu-guest-agent
+
+# Compatibility is installed by the SkyOS hook when packages are available.

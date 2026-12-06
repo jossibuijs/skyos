@@ -1,0 +1,27 @@
+#!/bin/sh
+set -eu
+
+cat > /etc/os-release <<'EOF'
+PRETTY_NAME="SkyOS Horizon Preview"
+NAME="SkyOS"
+VERSION="0.1.0 (Horizon)"
+VERSION_ID="0.1.0"
+ID=skyos
+ID_LIKE=debian
+EOF
+mkdir -p /etc/skyos
+printf '%s\n' 'SkyOS Horizon Preview 0.1.0' > /etc/skyos/release
+
+chmod +x /usr/local/bin/skyos-android-setup /usr/local/bin/skyos-windows-setup
+if apt-cache show wine >/dev/null 2>&1; then
+  apt-get install -y --no-install-recommends wine || true
+fi
+
+mkdir -p /etc/skel/.config/autostart
+cat > /etc/skel/.config/autostart/skyos-welcome.desktop <<'EOF'
+[Desktop Entry]
+Type=Application
+Name=SkyOS Welcome
+Exec=xdg-open /usr/share/doc/skyos/welcome.html
+X-KDE-autostart-after=panel
+EOF

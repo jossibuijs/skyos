@@ -1,0 +1,21 @@
+# Build output and generated live-build state
+outputs/
+iso/.build/
+iso/cache/
+iso/chroot/
+iso/binary/
+iso/auto/config.save
+iso/config/*
+!iso/config/package-lists/
+!iso/config/package-lists/**
+!iso/config/hooks/
+!iso/config/hooks/**
+!iso/config/includes.chroot/
+!iso/config/includes.chroot/**
+*.iso
+*.iso.sha256
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.swp
