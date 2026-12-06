@@ -1,5 +1,5 @@
 # SkyOS
-# (NOTE: THE ISO IS IN THE RELEASE AREA DON’T DOWNLOAD FROM ANY OTHER WEBSITE, ONLY THIS GITHUB
+# Important: Download SkyOS ISO files only from the official SkyOS GitHub Releases page. Do not download them from other websites.
 SkyOS is an installable, PC-first operating system built on a stable Linux base. Its goal is a simple desktop that can run Linux software, Android applications, and compatible Windows programs from one launcher.
 
 ## What SkyOS is
